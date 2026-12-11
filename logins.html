@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+        />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="styles/general.css">
+ <link rel="stylesheet" href="styles/logins.css">
+</head>
+<body>
+    
+    <div class="container">
+        <a href="#" class="promo">
+        <span>Free Courses 🌟 Sale Ends Soon, Get It Now</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+        
+    <header class="navbar">
+      <a href="index.html" class="logo">Innova</a>
+
+      <button class="nav-toggle" type="button" aria-controls="login-navigation" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="login-navigation" aria-label="Main navigation">
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="courses.html">Courses</a>
+          <a href="about.html">About Us</a>
+          <a href="contactus.html">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+          <a href="signup.html" class="signup">Sign Up</a>
+          <a href="logins.html" class="btn">Login</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="auth">
+
+      <section class="testimonials">
+        <h1>Students Testimonials</h1>
+        <p class="section-intro">Lorem ipsum dolor sit amet consectetur. Tempus tincidunt etiam eget elit id imperdiet et. Cras eu sit dignissim lorem nibh et. Ac cum eget habitasse in velit fringilla feugiat senectus in.</p>
+
+        <article class="testimonial">
+          <blockquote>The web design course provided a solid foundation for me. The instructors were knowledgeable and supportive, and the interactive learning environment was engaging. I highly recommend it!</blockquote>
+          <div class="testimonial-footer">
+            <div class="author">
+              <img src="images/guyjjjjjju.png" alt="" width="26" height="26">
+              <span>Sarah L</span>
+            </div>
+            <a href="#" class="btn-soft">Read More</a>
+          </div>
+        </article>
+
+        <div class="slider-controls">
+          <button type="button" aria-label="Previous testimonial"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+          <button type="button" aria-label="Next testimonial"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </section>
+
+      <section class="login-card">
+        <h2>Login</h2>
+        <p class="login-sub">Welcome back! Please log in to access your account.</p>
+
+        <form action="#" method="post">
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your Email" autocomplete="email" required>
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <div class="password-wrap">
+              <input type="password" id="password" name="password" placeholder="Enter your Password" autocomplete="current-password" required>
+              <button type="button" class="toggle-pw" aria-label="Show password"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+            </div>
+            <a href="#" class="forgot">Forgot Password?</a>
+          </div>
+
+          <label class="remember">
+            <input type="checkbox" name="remember">
+            <span>Remember Me</span>
+          </label>
+
+          <button type="submit" class="btn-block">Login</button>
+
+          <div class="divider"><span>OR</span></div>
+
+          <button type="button" class="btn-google"><svg width="16" height="16" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.5 5.8c4.4-4.1 7.1-10.1 7.1-17.5z"/><path fill="#FBBC05" d="M10.5 28.7a14.5 14.5 0 0 1 0-9.4l-7.9-6.1a24 24 0 0 0 0 21.6l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.5-5.8c-2.1 1.4-4.9 2.3-8.4 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg> Login with Google</button>
+
+          <p class="signup-line">
+            Don't have an account?
+            <a href="signup.html">Sign Up <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          </p>
+
+        </form>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Innova</a>
+          <ul class="contact-list">
+            <li><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:hello@innova.com">hello@innova.com</a></li>
+            <li><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><a href="tel:+919181323230">+91 91813 23 2309</a></li>
+            <li><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Somewhere in the World</span></li>
+          </ul>
+        </div>
+
+        <nav class="footer-col" aria-label="Home links">
+          <h4>Home</h4>
+          <ul>
+            <li><a href="index.html#benefits">Benefits</a></li>
+            <li><a href="courses.html">Our Courses</a></li>
+            <li><a href="index.html#testimonials">Our Testimonials</a></li>
+            <li><a href="index.html#faq">Our FAQ</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="About links">
+          <h4>About Us</h4>
+          <ul>
+            <li><a href="about.html">Company</a></li>
+            <li><a href="about.html#achievements">Achievements</a></li>
+            <li><a href="about.html#goals">Our Goals</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col">
+          <h4>Social Profiles</h4>
+          <ul class="socials">
+
+
+                    <div class="social-icons">
+                        <i class="bi bi-linkedin"></i>
+                        <i class="bi bi-facebook"></i>
+                        <i class="bi bi-twitter"></i>
+                    </div>
+
+
+      </div>
+
+      <p class="copyright">© 2023 Innova. All rights reserved.</p>
+
+    </div>
+  </footer>
+
+  <script>
+    var pw = document.getElementById("password");
+    document.querySelector(".toggle-pw").addEventListener("click", function () {
+      pw.type = pw.type === "password" ? "text" : "password";
+    });
+  </script>
+  <script src="general.js"></script>
+
+</body>
+</html>

@@ -8,8 +8,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Courses | Innova</title>
- <link rel="stylesheet" href="styles/course.css">
  <link rel="stylesheet" href="styles/general.css">
+ <link rel="stylesheet" href="styles/course.css">
 </head>
 <body>
 
@@ -25,19 +25,25 @@
     <header class="navbar">
       <a href="index.html" class="logo">Innova</a>
 
-     <ul class="nav-links">
-                    <li><a href="#">Home</a></li>
-                   <a href="course.html">Course</a>
-                    <li><a href="#">About Us</a></li>
-                    <li><a href="#">Pricing</a></li>
-                    <li><a href="#">Contact</a></li>
-                </ul>
+      <button class="nav-toggle" type="button" aria-controls="course-navigation" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
+      <nav class="nav-menu" id="course-navigation" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="course.html">Course</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contactus.html">Contact</a></li>
+        </ul>
 
-      <div class="nav-actions">
-        <a href="#" class="signup">Sign Up</a>
-        <a href="#" class="btn">Login</a>
-      </div>
+        <div class="nav-actions">
+          <a href="signup.html" class="signup">Sign Up</a>
+          <a href="logins.html" class="btn">Login</a>
+        </div>
+      </nav>
     </header>
 
     <main>
@@ -58,7 +64,7 @@
               <h2>Web Design Fundamentals</h2>
               <p>Learn the fundamentals of web design, including HTML, CSS, and responsive design principles. Develop the skills to create visually appealing and user-friendly websites.</p>
             </div>
-            <a href="#" class="btn-outline">View Course</a>
+           <a href="courseopen.html" class="btn-outline">View Course</a>
           </div>
 
           <div class="course-gallery">
@@ -130,7 +136,7 @@
               <h2>Graphic Design for Beginners</h2>
               <p>Discover the fundamentals of graphic design, including typography, color theory, layout design, and image manipulation techniques. Create visually stunning designs for print and digital media.</p>
             </div>
-            <a href="courseopen.html  " class="btn-outline">View Course</a>
+            <a href="courseopen.html" class="btn-outline">View Course</a>
           </div>
 
           <div class="course-gallery">
@@ -166,7 +172,7 @@
               <h2>Front-End Web Development</h2>
               <p>Become proficient in front-end web development. Learn HTML, CSS, JavaScript, and popular frameworks like Bootstrap and React. Build interactive and responsive websites.</p>
             </div>
-            <a href="#" class="btn-outline">View Course</a>
+          <a href="courseopen.html" class="btn-outline">View Course</a>
           </div>
 
           <div class="course-gallery">
@@ -202,7 +208,7 @@
               <h2>Front-End Web Development</h2>
               <p>Become proficient in front-end web development. Learn HTML, CSS, JavaScript, and popular frameworks like Bootstrap and React. Build interactive and responsive websites.</p>
             </div>
-            <a href="#" class="btn-outline">View Course</a>
+         <a href="courseopen.html" class="btn-outline">View Course</a>
           </div>
 
           <div class="course-gallery">
@@ -298,5 +304,6 @@
     </div>
   </footer>
 
+  <script src="general.js"></script>
 </body>
 </html>

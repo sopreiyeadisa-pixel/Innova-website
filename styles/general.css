@@ -96,8 +96,36 @@ a:focus-visible, button:focus-visible {
 .nav-links a:hover,
 .nav-links a.active { background: #ededed; }
 
+.nav-menu {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+}
+
 .nav-actions { display: flex; align-items: center; gap: 20px; }
 .signup { font-size: 12px; font-weight: 500; }
+
+.nav-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 4px;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--card);
+  cursor: pointer;
+}
+
+.nav-toggle span {
+  width: 18px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--text);
+}
 
 .btn {
   display: inline-block;
@@ -110,3 +138,62 @@ a:focus-visible, button:focus-visible {
   transition: filter .2s;
 }
 .btn:hover { filter: brightness(.95); }
+
+@media (max-width: 760px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .nav-toggle {
+    display: flex;
+    margin-left: auto;
+  }
+
+  .nav-menu {
+    display: none;
+    flex: 0 0 100%;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 8px 0;
+  }
+
+  .navbar.menu-open .nav-menu {
+    display: flex;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    margin: 0;
+    gap: 0;
+  }
+
+  .nav-links li + li,
+  .nav-links > a + a {
+    border-top: 1px solid var(--line);
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 12px 8px;
+  }
+
+  .nav-actions {
+    justify-content: flex-start;
+    margin: 12px 0 0;
+    padding: 12px 8px 0;
+    border-top: 1px solid var(--line);
+  }
+}
+
+@media (max-width: 520px) {
+  .navbar {
+    gap: 12px 8px;
+  }
+
+  .nav-actions {
+    gap: 12px;
+  }
+}
