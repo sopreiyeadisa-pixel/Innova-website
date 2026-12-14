@@ -23,17 +23,25 @@
     <header class="navbar">
       <a href="index.html" class="logo">Innova</a>
 
-      <nav class="nav-links" aria-label="Main">
-        <a href="index.html" class="active" aria-current="page">Home</a>
-        <a href="course.html">Courses</a>
-        <a href="about.html">About Us</a>
-        <a href="contact.html">Contact</a>
-      </nav>
+      <button class="nav-toggle" type="button" aria-controls="home-navigation" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-      <div class="nav-actions">
-        <a href="signup.html" class="signup">Sign Up</a>
-        <a href="logins.html" class="btn">Login</a>
-      </div>
+      <nav class="nav-menu" id="home-navigation" aria-label="Main navigation">
+        <div class="nav-links">
+          <a href="index.html" class="active" aria-current="page">Home</a>
+          <a href="course.html">Courses</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+          <a href="signup.html" class="signup">Sign Up</a>
+          <a href="logins.html" class="btn">Login</a>
+        </div>
+      </nav>
     </header>
 
     <main>
@@ -474,5 +482,6 @@
       });
     });
   </script>
+    <script src="general.js"></script>
     </body>
 </html>

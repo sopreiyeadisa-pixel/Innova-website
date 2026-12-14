@@ -12,8 +12,8 @@
     <link rel="stylesheet" href="styles/general.css">
 </head>
 
-<div class="container">
-      <body>
+<body>
+  <div class="container">
           <a href="#" class="promo">
           <span>Free Courses 🌟 Sale Ends Soon, Get It Now</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -22,17 +22,25 @@
     <header class="navbar">
       <a href="index.html" class="logo">Innova</a>
 
-      <nav class="nav-links" aria-label="Main">
-        <a href="index.html">Home</a>
-        <a href="course.html">Courses</a>
-        <a href="about.html">About Us</a>
-        <a href="contactus.html">Contact</a>
-      </nav>
+      <button class="nav-toggle" type="button" aria-controls="signup-navigation" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-      <div class="nav-actions">
-        <a href="signup.html" class="signup">Sign Up</a>
-        <a href="logins.html" class="btn">Login</a>
-      </div>
+      <nav class="nav-menu" id="signup-navigation" aria-label="Main navigation">
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="course.html">Courses</a>
+          <a href="about.html">About Us</a>
+          <a href="contactus.html">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+          <a href="signup.html" class="signup">Sign Up</a>
+          <a href="logins.html" class="btn">Login</a>
+        </div>
+      </nav>
     </header>
 
     <main class="auth">
@@ -161,5 +169,6 @@
       pw.type = pw.type === "password" ? "text" : "password";
     });
   </script>
+<script src="general.js"></script>
 </body>
 </html>
