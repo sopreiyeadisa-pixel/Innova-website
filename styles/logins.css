@@ -373,6 +373,10 @@ a:focus-visible, button:focus-visible {
     padding: 0 20px;
   }
 
+  .promo {
+    margin: 12px 0 0;
+  }
+
   .auth {
     grid-template-columns: 1fr;
     gap: 32px;
@@ -398,9 +402,26 @@ a:focus-visible, button:focus-visible {
     padding: 0 16px;
   }
 
+  .promo {
+    min-height: 44px;
+    text-align: center;
+  }
+
+  .promo span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
   .auth {
     gap: 28px;
     padding: 28px 0 44px;
+  }
+
+  .field input,
+  .btn-block,
+  .btn-google {
+    min-height: 48px;
   }
 
   .testimonials h1 {
@@ -422,5 +443,13 @@ a:focus-visible, button:focus-visible {
 
   .footer {
     padding-top: 36px;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-brand {
+    grid-column: auto;
   }
 }
